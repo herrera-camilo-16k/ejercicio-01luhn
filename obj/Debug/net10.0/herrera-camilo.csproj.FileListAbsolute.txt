@@ -1,0 +1,14 @@
+C:\Users\User\DiplomadoDonet\ejercicio-01-luhn\herrera-camilo\bin\Debug\net10.0\herrera-camilo.exe
+C:\Users\User\DiplomadoDonet\ejercicio-01-luhn\herrera-camilo\bin\Debug\net10.0\herrera-camilo.deps.json
+C:\Users\User\DiplomadoDonet\ejercicio-01-luhn\herrera-camilo\bin\Debug\net10.0\herrera-camilo.runtimeconfig.json
+C:\Users\User\DiplomadoDonet\ejercicio-01-luhn\herrera-camilo\bin\Debug\net10.0\herrera-camilo.dll
+C:\Users\User\DiplomadoDonet\ejercicio-01-luhn\herrera-camilo\bin\Debug\net10.0\herrera-camilo.pdb
+C:\Users\User\DiplomadoDonet\ejercicio-01-luhn\herrera-camilo\obj\Debug\net10.0\herrera-camilo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\DiplomadoDonet\ejercicio-01-luhn\herrera-camilo\obj\Debug\net10.0\herrera-camilo.AssemblyInfoInputs.cache
+C:\Users\User\DiplomadoDonet\ejercicio-01-luhn\herrera-camilo\obj\Debug\net10.0\herrera-camilo.AssemblyInfo.cs
+C:\Users\User\DiplomadoDonet\ejercicio-01-luhn\herrera-camilo\obj\Debug\net10.0\herrera-camilo.csproj.CoreCompileInputs.cache
+C:\Users\User\DiplomadoDonet\ejercicio-01-luhn\herrera-camilo\obj\Debug\net10.0\herrera-camilo.dll
+C:\Users\User\DiplomadoDonet\ejercicio-01-luhn\herrera-camilo\obj\Debug\net10.0\refint\herrera-camilo.dll
+C:\Users\User\DiplomadoDonet\ejercicio-01-luhn\herrera-camilo\obj\Debug\net10.0\herrera-camilo.pdb
+C:\Users\User\DiplomadoDonet\ejercicio-01-luhn\herrera-camilo\obj\Debug\net10.0\herrera-camilo.genruntimeconfig.cache
+C:\Users\User\DiplomadoDonet\ejercicio-01-luhn\herrera-camilo\obj\Debug\net10.0\ref\herrera-camilo.dll
